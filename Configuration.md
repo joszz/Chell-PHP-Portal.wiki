@@ -1,1 +1,30 @@
 # First time setup
+
+# Supported integrations
+
+- [Couchpotato](https://couchpota.to//)
+- [Docker](https://www.docker.com/)
+- [Duo](https://duo.com/)
+- [HyperVAdmin](https://github.com/joszz/HyperVAdmin)
+- [ImageProxy](https://github.com/willnorris/imageproxy)
+- [Jellyfin](https://jellyfin.org/)
+- [Kodi](https://kodi.tv/)
+- [Motion](https://motion-project.github.io/)
+- [PHPSysInfo](http://phpsysinfo.github.io/phpsysinfo/)
+- [Pihole](https://pi-hole.net/)
+- [Pulseway](https://www.pulseway.com/)
+- [QBittorrent](https://www.qbittorrent.org/)
+- [Radarr](https://radarr.video/)
+- [Redis](https://redis.io/)
+- [Remote Control of PSA car](https://github.com/flobz/psa_car_controller)
+- [Roborock](https://github.com/rytilahti/python-miio)
+- [Sickrage](https://sickrage.github.io/)
+- [Sonarr](https://sonarr.tv/)
+- SNMP
+- [Subsonic](http://www.subsonic.org/pages/index.jsp)
+- [Tdarr](https://tdarr.io/)
+- [TMDB](https://www.themoviedb.org/)
+- [Transmission](https://www.transmissionbt.com/)
+- [Verisure](https://github.com/persandstrom/python-verisure)
+- [WhatIsMyBrowser](https://www.whatismybrowser.com/)
+- [Youless](https://www.youless.nl/)
