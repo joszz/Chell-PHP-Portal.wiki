@@ -4,7 +4,6 @@ When you access Chell for the first time, you will be redirected to a small firs
 A few required fields listed below will be displayed, with additional information;
 
 - **MySQL host**
-
 When using Docker, this has to be the hostname of the container running MySQL. In the example compose file the container's name is "db".
 If not running from Docker you can point to an IP/Hostname/URL where the database can be found.
 - **MySQL root password**
