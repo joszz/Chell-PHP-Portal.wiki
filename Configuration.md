@@ -26,7 +26,14 @@ This is the user that will be initially created. Any name will do which you can 
 - **Chell website password**<br />
 This is the password that will be initially created.
 
+# Additional setup
+
+After first time setup, and logging in, you will be able to setup Chell by going into the hamburger menu and clicking the cog icon.
+Most of the configuration is accomponied by a question mark button, giving some explenation of how to use the feature.
+
 # Supported integrations
+
+These external services are currently integrated in Chell
 
 - [Couchpotato](https://couchpota.to//)
 - [Docker](https://www.docker.com/)
