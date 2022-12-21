@@ -35,15 +35,12 @@ Most of the configuration is accomponied by a question mark button, giving some 
 
 These external services are currently integrated in Chell
 
-- [Couchpotato](https://couchpota.to//)
 - [Docker](https://www.docker.com/)
 - [Duo](https://duo.com/)
 - [HyperVAdmin](https://github.com/joszz/HyperVAdmin)
 - [ImageProxy](https://github.com/willnorris/imageproxy)
 - [Jellyfin](https://jellyfin.org/)
-- [Kodi](https://kodi.tv/)
 - [Motion](https://motion-project.github.io/)
-- [PHPSysInfo](http://phpsysinfo.github.io/phpsysinfo/)
 - [Pihole](https://pi-hole.net/)
 - [Pulseway](https://www.pulseway.com/)
 - [QBittorrent](https://www.qbittorrent.org/)
@@ -51,7 +48,6 @@ These external services are currently integrated in Chell
 - [Redis](https://redis.io/)
 - [Remote Control of PSA car](https://github.com/flobz/psa_car_controller)
 - [Roborock](https://github.com/rytilahti/python-miio)
-- [Sickrage](https://sickrage.github.io/)
 - [Sonarr](https://sonarr.tv/)
 - SNMP
 - [Subsonic](http://www.subsonic.org/pages/index.jsp)
