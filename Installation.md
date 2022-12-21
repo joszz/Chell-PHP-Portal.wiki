@@ -11,7 +11,7 @@ Once you run the container, you are able to access the website on the published 
 
 When you've finished the first time setup, you can login and configure the rest of Chell in the setings.
 
-# Install directly
+# Install on baremetal
 
 Before continuing, take a look at the prerequisites above. Those are required to run this project.
 
