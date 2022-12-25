@@ -7,7 +7,7 @@ The easiest way is to use the container images provided.
 
 This project consists of 2 containers by default; Chell and MySQL. Take a look at the [docker-compose file](https://raw.githubusercontent.com/joszz/Chell-PHP-Portal/master/docker-compose.yml) in the root of this project to get you started.
 
-For the disk widget to work, you will have to specify volumes in the container mounted under /mnt/<mountname>. The disk widget will grab all volumes in /mnt and list them with their <mountname>.
+For the disk widget to work, you will have to specify volumes in the container mounted under /mnt/[mountname]. The disk widget will grab all volumes in /mnt and list them with their [mountname].
 
 Once you run the container, you are able to access the website on the published port. The first time it shows a small wizard like page to complete the setup.
 
